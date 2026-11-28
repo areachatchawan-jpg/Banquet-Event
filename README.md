@@ -257,3 +257,6 @@
 
 ## Import — 21 Nov 2026 (`js/import-20261121-cud10.js`) · Queensland
 - ใบ 26/11 สาธิตจุฬาฯ รุ่น 10 — CUD 10 Bohemian Reunion · DD2 11.00–16.00 · 50 / 60 · บุฟเฟ่ต์ A 850 + วงดนตรี 5,000 + เบียร์ 40 ขวด · มัดจำ 20,000
+
+## Import — 20 Nov 2026 (`js/import-20261120-swu.js`) · Baiyoke Sky
+- ใบ 28/11 คณะบริหารธุรกิจเพื่อสังคม มศว · Rainbow Hall 180 / 190 + กลางวัน Crystal Grill 82 (120) / Bangkok Balcony 81 (60) · 950 × 180 = 171,000
