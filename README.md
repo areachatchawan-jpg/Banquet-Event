@@ -274,3 +274,8 @@
 - `import-20261202-gpo.js` · QL 1/12 องค์การเภสัชกรรม · 2 ธ.ค. DD1 + Mum's Bistro · 90/100 · 85,500 · รวมใบแก้ไข 27/11 (จัดกลุ่ม + เพิ่มเมนู) V2
 - `import-20261204-ktb.js` · QL 7/12 ธนาคารกรุงไทย (ร่าง) · 4 ธ.ค. DD1 17.00–22.00 · 100/110 · 97,000
 - `import-20261126-nesdc.js` · BY 30/11 สศช. · 26–27 พ.ย. Rainbow Hall + Bangkok Sky · ใบแก้ไข 25/11 + 26/11 (V3) · 100 / 90 · 161,500
+
+## Import — 28 Nov 2026 batch 2
+- `import-20261219-rongtai.js` · BY 1/12 โหลงไท่ New Year Party · 19 ธ.ค. Kontent Space · 90/100 · 84,500 · มัดจำ 25,350
+- `import-20261128-goodfarmer.js` · BY 34/11 กู๊ดฟาร์เมอร์ฟู้ดส์ · 28 พ.ย. Sky Room 17 · 25/32 · 73,000
+- `import-202612xx-amway.js` × 5 · QL 2/12–6/12 BUZZOLUTE (AMWAY) · DD1 เช่าห้อง Theater 450 · 3, 6, 10, 17, 24 ธ.ค. · รวม 285,000
