@@ -260,3 +260,6 @@
 
 ## Import — 20 Nov 2026 (`js/import-20261120-swu.js`) · Baiyoke Sky
 - ใบ 28/11 คณะบริหารธุรกิจเพื่อสังคม มศว · Rainbow Hall 180 / 190 + กลางวัน Crystal Grill 82 (120) / Bangkok Balcony 81 (60) · 950 × 180 = 171,000
+
+## Import — 18 Nov 2026 (`js/import-20261118-commarts.js`) · Baiyoke Sky
+- ใบ 25/11 คณะนิเทศศาสตร์ จุฬาฯ "พบป๋าสังสรรค์ สุรพล คนเท่" · Kontent Space 19 · 17.00–22.00 · 100 / 110 · บุฟเฟ่ต์ B 650 × 100 = 65,000
