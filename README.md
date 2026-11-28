@@ -251,3 +251,6 @@
 
 ## Patch — 28 Nov 2026 (`js/patch-20261128-pinthong-room.js`) · Baiyoke Sky
 - ใบ 17/11 ปิ่นทองกรุ๊ป (17–18 พ.ย.) — ใบแก้ไข 6/11: ห้องประชุม Meeting Room 1 ชั้น 69 → Sky Room ชั้น 17 → V2
+
+## Patch — 28 Nov 2026 (`js/patch-20261128-carlack-adj.js`) · Queensland
+- ใบ 15/11 คาร์แลค (18 พ.ย.) — UPDATE 10/11 (Artwork LIQUI MOLY + เบรค) และใบแก้ไข 16/11 ราคา 800 → 900 (กลางวัน 600) → V2 · ยอด 112,500 · คงเหลือ 85,500
