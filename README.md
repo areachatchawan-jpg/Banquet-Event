@@ -266,3 +266,6 @@
 
 ## Patch — 28 Nov 2026 (`js/patch-20261128-watnairong-rev.js`) · Baiyoke Sky
 - ใบ 27/11 วัดนายโรง (18 พ.ย.) มีในระบบแล้ว · แนบใบคาดการณ์รายได้ 70,000
+
+## Import — 4 Dec 2026 (`js/import-20261204-guard.js`) · Baiyoke Sky
+- ใบ 3/12 การ์ด แอสโซซิเอท "Purple Magic Night 2027" · Kontent Space 19 · 18.00–23.00 · 60 / 70 · 61,500 · มัดจำ 18,450
