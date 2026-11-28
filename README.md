@@ -248,3 +248,6 @@
 
 ## Patch — 28 Nov 2026 (`js/patch-20261128-shi30-adj.js`) · Baiyoke Sky
 - ใบ 22/11 บัญชี จุฬาฯ รุ่น 30 (21 พ.ย.) — ใบแก้ไข 17/11: ราคา 750 → 850 · เมนู A → B (Seafood Station) → V2 · ยอดใหม่ 103,000
+
+## Patch — 28 Nov 2026 (`js/patch-20261128-pinthong-room.js`) · Baiyoke Sky
+- ใบ 17/11 ปิ่นทองกรุ๊ป (17–18 พ.ย.) — ใบแก้ไข 6/11: ห้องประชุม Meeting Room 1 ชั้น 69 → Sky Room ชั้น 17 → V2
