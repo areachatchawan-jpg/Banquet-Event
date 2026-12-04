@@ -290,3 +290,4 @@
 - BY 6/12 Realtor 6 Pack (Money6Pack) 7/12 (`import-20261207-realtor6pack.js`) · 141,500
 - BY 8/12 วิทยาลัยอาชีวศึกษาเอี่ยมละออ ศึกษาดูงาน 23/12 (`import-20261223-eovc.js`) · 25,970
 - Patch QL 1/12 GPO ใบแก้ไข 1/12 การันตี 100 / set up 110 (`patch-20261202-gpo-guarantee.js`)
+- BY 9/12 Thai Talent WMTC Gala — Outside Catering หอประชุมกองทัพเรือ 6/12 (`import-20261206-wmtc-gala.js`) · 656,000
