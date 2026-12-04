@@ -291,3 +291,5 @@
 - BY 8/12 วิทยาลัยอาชีวศึกษาเอี่ยมละออ ศึกษาดูงาน 23/12 (`import-20261223-eovc.js`) · 25,970
 - Patch QL 1/12 GPO ใบแก้ไข 1/12 การันตี 100 / set up 110 (`patch-20261202-gpo-guarantee.js`)
 - BY 9/12 Thai Talent WMTC Gala — Outside Catering หอประชุมกองทัพเรือ 6/12 (`import-20261206-wmtc-gala.js`) · 656,000
+- BY 7/12 ออมสิน 9/12 · BY 10/12 CFRO Central Pattana 8/12 · BY 12/12 ธรรมนิติ 13/12 · BY 14/12 SPENT 10/12
+- QL 9/12 ชมรมผู้บริหาร ทบ. 8/12 · QL 10/12 G-Able 10/12 · QL 11/12 Salesforce 9/12 · QL 8/12 สป.อว. EdPEx 20/12
