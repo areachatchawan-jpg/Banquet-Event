@@ -282,3 +282,8 @@
 
 ## Import — 2–3 Dec 2026 (`js/import-20261202-wmtc.js`) · Baiyoke Sky
 - ใบ 2/12 Thai Talent — 2026 WMTC · Rainbow Hall / Sky Room (Veg & Jain) / Kontent Space / Bangkok Sky · 506,500
+
+- BY 5/12 SESAME SARL Opening Ceremony 1/12 (`import-20261201-sesame.js`) · 59,870
+- BY 4/12 Eco Ring "Born to be Denim" 4/12 (`import-20261204-ecoring.js`) · 85,000
+- Patch BY 3/12 Guard ใบแก้ไข 28/11: 900 บาท · อาหาร 18.30 (`patch-20261204-guard-adj.js`)
+- Patch QL 7/12 KTB เมนู A + VIP 3 โต๊ะ (`patch-20261204-ktb-menu.js`)
