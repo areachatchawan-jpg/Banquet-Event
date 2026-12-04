@@ -279,3 +279,6 @@
 - `import-20261219-rongtai.js` · BY 1/12 โหลงไท่ New Year Party · 19 ธ.ค. Kontent Space · 90/100 · 84,500 · มัดจำ 25,350
 - `import-20261128-goodfarmer.js` · BY 34/11 กู๊ดฟาร์เมอร์ฟู้ดส์ · 28 พ.ย. Sky Room 17 · 25/32 · 73,000
 - `import-202612xx-amway.js` × 5 · QL 2/12–6/12 BUZZOLUTE (AMWAY) · DD1 เช่าห้อง Theater 450 · 3, 6, 10, 17, 24 ธ.ค. · รวม 285,000
+
+## Import — 2–3 Dec 2026 (`js/import-20261202-wmtc.js`) · Baiyoke Sky
+- ใบ 2/12 Thai Talent — 2026 WMTC · Rainbow Hall / Sky Room (Veg & Jain) / Kontent Space / Bangkok Sky · 506,500
