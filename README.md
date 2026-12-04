@@ -287,3 +287,6 @@
 - BY 4/12 Eco Ring "Born to be Denim" 4/12 (`import-20261204-ecoring.js`) · 85,000
 - Patch BY 3/12 Guard ใบแก้ไข 28/11: 900 บาท · อาหาร 18.30 (`patch-20261204-guard-adj.js`)
 - Patch QL 7/12 KTB เมนู A + VIP 3 โต๊ะ (`patch-20261204-ktb-menu.js`)
+- BY 6/12 Realtor 6 Pack (Money6Pack) 7/12 (`import-20261207-realtor6pack.js`) · 141,500
+- BY 8/12 วิทยาลัยอาชีวศึกษาเอี่ยมละออ ศึกษาดูงาน 23/12 (`import-20261223-eovc.js`) · 25,970
+- Patch QL 1/12 GPO ใบแก้ไข 1/12 การันตี 100 / set up 110 (`patch-20261202-gpo-guarantee.js`)
