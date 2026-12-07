@@ -295,3 +295,4 @@
 - QL 9/12 ชมรมผู้บริหาร ทบ. 8/12 · QL 10/12 G-Able 10/12 · QL 11/12 Salesforce 9/12 · QL 8/12 สป.อว. EdPEx 20/12
 - QL 12/12 วปรอ.4515 งานเลี้ยง 11/12 (`import-20261211-wpro.js`) · 45,000
 - BY 11/12 วรัตถา MelodyPlus New Year Party 16/12 (`import-20261216-melodyplus.js`) · 78,200
+- Patch QL 9/12 ชมรมผู้บริหาร ทบ. ใบแก้ไข 7/12 ค่านำเข้า 1,000 + 5,000 (`patch-20261208-armyclub-adj.js`)
