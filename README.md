@@ -294,3 +294,4 @@
 - BY 7/12 ออมสิน 9/12 · BY 10/12 CFRO Central Pattana 8/12 · BY 12/12 ธรรมนิติ 13/12 · BY 14/12 SPENT 10/12
 - QL 9/12 ชมรมผู้บริหาร ทบ. 8/12 · QL 10/12 G-Able 10/12 · QL 11/12 Salesforce 9/12 · QL 8/12 สป.อว. EdPEx 20/12
 - QL 12/12 วปรอ.4515 งานเลี้ยง 11/12 (`import-20261211-wpro.js`) · 45,000
+- BY 11/12 วรัตถา MelodyPlus New Year Party 16/12 (`import-20261216-melodyplus.js`) · 78,200
