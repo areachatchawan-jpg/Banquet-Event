@@ -298,3 +298,4 @@
 - Patch QL 9/12 ชมรมผู้บริหาร ทบ. ใบแก้ไข 7/12 ค่านำเข้า 1,000 + 5,000 (`patch-20261208-armyclub-adj.js`)
 - QL 13/12 After Party Wedding คุณเคที 12/12 ร่าง (`import-20261212-kate.js`) · 127,500
 - BY 15/12 ปิ่นทองกรุ๊ป Safety Officer (Japanese) 15–16/12 (`import-20261215-pinthong.js`) · 20,000
+- BY 16/12 Magnum Icecream TMICC DT Conference 20–21/12 (`import-20261220-magnum.js`) · 43,200 ชำระแล้ว
