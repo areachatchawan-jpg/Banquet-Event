@@ -296,3 +296,4 @@
 - QL 12/12 วปรอ.4515 งานเลี้ยง 11/12 (`import-20261211-wpro.js`) · 45,000
 - BY 11/12 วรัตถา MelodyPlus New Year Party 16/12 (`import-20261216-melodyplus.js`) · 78,200
 - Patch QL 9/12 ชมรมผู้บริหาร ทบ. ใบแก้ไข 7/12 ค่านำเข้า 1,000 + 5,000 (`patch-20261208-armyclub-adj.js`)
+- QL 13/12 After Party Wedding คุณเคที 12/12 ร่าง (`import-20261212-kate.js`) · 127,500
