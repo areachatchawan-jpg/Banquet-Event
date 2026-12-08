@@ -300,3 +300,4 @@
 - BY 15/12 ปิ่นทองกรุ๊ป Safety Officer (Japanese) 15–16/12 (`import-20261215-pinthong.js`) · 20,000
 - BY 16/12 Magnum Icecream TMICC DT Conference 20–21/12 (`import-20261220-magnum.js`) · 43,200 ชำระแล้ว
 - BY 18/12 เจดับบิวเทค (JW TECH) Party 18/12 (`import-20261218-jwtech.js`) · 332,000
+- QL 15/12 เอ็มโอแค็ป (MOCAP) Party 18/12 (`import-20261218-mocap.js`) · 51,000
