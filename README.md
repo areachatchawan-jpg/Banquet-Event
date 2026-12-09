@@ -302,3 +302,4 @@
 - BY 18/12 เจดับบิวเทค (JW TECH) Party 18/12 (`import-20261218-jwtech.js`) · 332,000
 - QL 15/12 เอ็มโอแค็ป (MOCAP) Party 18/12 (`import-20261218-mocap.js`) · 51,000
 - QL 16/12 โซล คอฟฟี่ CHRIST SOL MAS 13/12 (`import-20261213-solcoffee.js`) · 333,000
+- Patch QL 13/12 Boom & Gade REVISE 9/12: Final · 240 ท่าน · 16.00 · เมนู B (`patch-20261212-kate-revise.js`) · 204,000
