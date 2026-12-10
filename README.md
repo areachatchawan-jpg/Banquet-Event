@@ -304,3 +304,4 @@
 - QL 16/12 โซล คอฟฟี่ CHRIST SOL MAS 13/12 (`import-20261213-solcoffee.js`) · 333,000
 - Patch QL 13/12 Boom & Gade REVISE 9/12: Final · 240 ท่าน · 16.00 · เมนู B (`patch-20261212-kate-revise.js`) · 204,000
 - QL 17/12 DIPROM ประชุมวิพากษ์ 14/12 (`import-20261214-diprom.js`) · 81,000
+- BY 20/12 สวทศ. นำเสนอผลงานครู 13/12 (`import-20261213-taste.js`) · 82,500
