@@ -306,3 +306,4 @@
 - QL 17/12 DIPROM ประชุมวิพากษ์ 14/12 (`import-20261214-diprom.js`) · 81,000
 - BY 20/12 สวทศ. นำเสนอผลงานครู 13/12 (`import-20261213-taste.js`) · 82,500
 - Patch BY 12/12 ธรรมนิติ ใบแก้ไข การันตี 40 / set up 50 (`patch-20261213-dharmniti-adj.js`)
+- QL 14/12 ด๊อปปิโอเทค Netflix Night 18/12 (`import-20261218-doppio.js`) · 273,000
