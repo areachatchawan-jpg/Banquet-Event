@@ -305,3 +305,4 @@
 - Patch QL 13/12 Boom & Gade REVISE 9/12: Final · 240 ท่าน · 16.00 · เมนู B (`patch-20261212-kate-revise.js`) · 204,000
 - QL 17/12 DIPROM ประชุมวิพากษ์ 14/12 (`import-20261214-diprom.js`) · 81,000
 - BY 20/12 สวทศ. นำเสนอผลงานครู 13/12 (`import-20261213-taste.js`) · 82,500
+- Patch BY 12/12 ธรรมนิติ ใบแก้ไข การันตี 40 / set up 50 (`patch-20261213-dharmniti-adj.js`)
