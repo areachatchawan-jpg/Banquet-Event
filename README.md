@@ -309,3 +309,5 @@
 - QL 14/12 ด๊อปปิโอเทค Netflix Night 18/12 (`import-20261218-doppio.js`) · 273,000
 - Patch BY 12/12 ธรรมนิติ ใบแก้ไขฉบับ 2 การันตี 50 / set up 60 (`patch-20261213-dharmniti-adj2.js`)
 - Patch QL 15/12 MOCAP ใบแก้ไข 11/12 การันตี 58 / set up 70 + เมนู A (`patch-20261218-mocap-adj.js`)
+- BY 21/12 Central Pattana Community Mall 14/12 (`import-20261214-cpncm.js`) · 75,000
+- BY 22/12 แอนตี้ไฟร์ Colour of Your Birth 25/12 (`import-20261225-antifire.js`) · 59,500
