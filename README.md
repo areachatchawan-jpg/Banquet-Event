@@ -308,3 +308,4 @@
 - Patch BY 12/12 ธรรมนิติ ใบแก้ไข การันตี 40 / set up 50 (`patch-20261213-dharmniti-adj.js`)
 - QL 14/12 ด๊อปปิโอเทค Netflix Night 18/12 (`import-20261218-doppio.js`) · 273,000
 - Patch BY 12/12 ธรรมนิติ ใบแก้ไขฉบับ 2 การันตี 50 / set up 60 (`patch-20261213-dharmniti-adj2.js`)
+- Patch QL 15/12 MOCAP ใบแก้ไข 11/12 การันตี 58 / set up 70 + เมนู A (`patch-20261218-mocap-adj.js`)
