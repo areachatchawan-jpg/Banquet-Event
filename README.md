@@ -313,3 +313,4 @@
 - BY 22/12 แอนตี้ไฟร์ Colour of Your Birth 25/12 (`import-20261225-antifire.js`) · 59,500
 - QL 18/12 อายิโนะโมะโต๊ะ Meeting 21/12 (`import-20261221-ajinomoto.js`) · ชำระแล้ว 89,000
 - BY 13/12 Central Pattana Team Building 14/12 (`import-20261214-cptb.js`) · 125,000
+- BY 23/12 คูโบต้ายนต์ตระการ Thank You Night 16/12 (`import-20261216-kubota.js`) · 47,500
