@@ -314,3 +314,4 @@
 - QL 18/12 อายิโนะโมะโต๊ะ Meeting 21/12 (`import-20261221-ajinomoto.js`) · ชำระแล้ว 89,000
 - BY 13/12 Central Pattana Team Building 14/12 (`import-20261214-cptb.js`) · 125,000
 - BY 23/12 คูโบต้ายนต์ตระการ Thank You Night 16/12 (`import-20261216-kubota.js`) · 47,500
+- BY 24/12 ทีเอส-มิยิง (migo) Christmas Party 18/12 (`import-20261218-migo.js`) · 109,300
