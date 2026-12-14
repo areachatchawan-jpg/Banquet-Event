@@ -315,3 +315,5 @@
 - BY 13/12 Central Pattana Team Building 14/12 (`import-20261214-cptb.js`) · 125,000
 - BY 23/12 คูโบต้ายนต์ตระการ Thank You Night 16/12 (`import-20261216-kubota.js`) · 47,500
 - BY 24/12 ทีเอส-มิยิง (migo) Christmas Party 18/12 (`import-20261218-migo.js`) · 109,300
+- QL 19/12 รพ.พญาไท 1 เภสัชกรรม 24/12 (`import-20261224-pyt1.js`) · 44,000
+- QL 20/12 กรุงไทยคอมพิวเตอร์ 23/12 (`import-20261223-ktcs.js`) · 38,000
