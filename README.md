@@ -320,3 +320,4 @@
 - QL 22/12 งานเลี้ยงคุณแม่นิด 19/12 (`import-20261219-maenid.js`) · 37,500
 - Patch BY 1/12 โหลงไท่ ใบแก้ไข 15/12 การันตี 100 · โต๊ะ 13 (`patch-20261219-rongtai-adj.js`)
 - QL 21/12 Digital Jump Start 4 Meeting + Party 19/12 (`import-20261219-djs4.js`) · 45,000
+- Patch BY 18/12 JW Tech ใบแก้ไข 15/12 การันตี 370 (`patch-20261218-jwtech-adj.js`)
