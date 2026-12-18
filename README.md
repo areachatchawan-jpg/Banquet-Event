@@ -325,3 +325,4 @@
 - BY 17/12 The Raya Surawong New Year 22/12 (`import-20261222-raya.js`) · 56,000
 - QL 23/12 TREBA Broker Day 2026 22/12 (`import-20261222-treba.js`) · 475,000
 - QL 24/12 สำนักงานคณะกรรมการกฤษฎีกา (OCS) 21/12 (`import-20261221-ocs.js`) · 58,500
+- QL 25/12 อินเทลโนเวชั่น Meeting + Party 25/12 ร่าง (`import-20261225-intelnovation.js`) · 150,000
