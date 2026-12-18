@@ -329,3 +329,4 @@
 - BY 25/12 จีแคป GCAP GOLD New Year Party 19/12 (`import-20261219-gcap.js`) · 136,000
 - Patch QL 19/12 รพ.พญาไท 1 UPDATE 17.12 Artwork เกษียณพี่คุ้ง · ชมพู · 18.30 (`patch-20261224-pyt1-update.js`)
 - patch-20261222-treba-vvip.js — QL 23/12 TREBA: รายชื่อแขก VVIP 15 ธ.ค. + ทะเบียนรถ (ข้อมูลประกอบ)
+- restore-20261222.js — กู้งานวันที่ 22 ธ.ค. (QL 23/12 TREBA · BY 17/12 The Raya) ถ้าหายจากฐานข้อมูล
