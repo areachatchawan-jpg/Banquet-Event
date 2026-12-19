@@ -330,3 +330,5 @@
 - Patch QL 19/12 รพ.พญาไท 1 UPDATE 17.12 Artwork เกษียณพี่คุ้ง · ชมพู · 18.30 (`patch-20261224-pyt1-update.js`)
 - patch-20261222-treba-vvip.js — QL 23/12 TREBA: รายชื่อแขก VVIP 15 ธ.ค. + ทะเบียนรถ (ข้อมูลประกอบ)
 - restore-20261222.js — กู้งานวันที่ 22 ธ.ค. (QL 23/12 TREBA · BY 17/12 The Raya) ถ้าหายจากฐานข้อมูล
+- import-20261223-mot.js — QL 26/12 กระทรวงคมนาคม 23 ธ.ค. (ร่าง)
+- patch-20261221-ocs-monthfix.js — QL 24/12 OCS: BEO แก้เดือนหัวฟังก์ชั่น
