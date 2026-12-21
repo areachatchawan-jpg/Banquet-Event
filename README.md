@@ -334,3 +334,4 @@
 - patch-20261221-ocs-monthfix.js — QL 24/12 OCS: BEO แก้เดือนหัวฟังก์ชั่น
 - import-20261223-raocc.js — BY 31/12 RAOCC รพ.รามาธิบดี 23 ธ.ค. (งานปีใหม่ Sky Room)
 - patch-20261223-mot-menu.js — QL 26/12 กระทรวงคมนาคม: เมนูกลางวัน (V2)
+- import-20261223-tifw.js — BY 26/12 Thailand International Fashion Week 23 ธ.ค. (Kontent Space)
