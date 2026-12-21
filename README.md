@@ -332,3 +332,4 @@
 - restore-20261222.js — กู้งานวันที่ 22 ธ.ค. (QL 23/12 TREBA · BY 17/12 The Raya) ถ้าหายจากฐานข้อมูล
 - import-20261223-mot.js — QL 26/12 กระทรวงคมนาคม 23 ธ.ค. (ร่าง)
 - patch-20261221-ocs-monthfix.js — QL 24/12 OCS: BEO แก้เดือนหัวฟังก์ชั่น
+- import-20261223-raocc.js — BY 31/12 RAOCC รพ.รามาธิบดี 23 ธ.ค. (งานปีใหม่ Sky Room)
