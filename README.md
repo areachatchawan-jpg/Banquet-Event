@@ -338,3 +338,4 @@
 - import-20261223-osotspa.js — BY 27/12 OSOTSPA SHE Team Seminar 23 ธ.ค. (+ Adjustment อาหารว่าง)
 - import-20261224-btaskee.js — BY 29/12 bTaskee งานเลี้ยง 24 ธ.ค. (Rainbow Hall)
 - patch-20261223-osotspa-adjdate.js — BY 27/12 โอสถสภา: ยืนยันวันที่ Adjustment 21 ธ.ค.
+- import-20261224-tbs.js — BY 30/12 TBS Staff Town Hall 24 ธ.ค. (Kontent Space)
