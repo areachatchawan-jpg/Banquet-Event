@@ -336,3 +336,4 @@
 - patch-20261223-mot-menu.js — QL 26/12 กระทรวงคมนาคม: เมนูกลางวัน (V2)
 - import-20261223-tifw.js — BY 26/12 Thailand International Fashion Week 23 ธ.ค. (Kontent Space)
 - import-20261223-osotspa.js — BY 27/12 OSOTSPA SHE Team Seminar 23 ธ.ค. (+ Adjustment อาหารว่าง)
+- import-20261224-btaskee.js — BY 29/12 bTaskee งานเลี้ยง 24 ธ.ค. (Rainbow Hall)
