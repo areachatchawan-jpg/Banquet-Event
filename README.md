@@ -339,3 +339,4 @@
 - import-20261224-btaskee.js — BY 29/12 bTaskee งานเลี้ยง 24 ธ.ค. (Rainbow Hall)
 - patch-20261223-osotspa-adjdate.js — BY 27/12 โอสถสภา: ยืนยันวันที่ Adjustment 21 ธ.ค.
 - import-20261224-tbs.js — BY 30/12 TBS Staff Town Hall 24 ธ.ค. (Kontent Space)
+- import-20261226-thaihealth.js — BY 35/12 สสส. ประชุม 26 ธ.ค. (Meeting Room 1 ชั้น 69)
