@@ -343,3 +343,4 @@
 - import-20261227-taste2.js — BY 34/12 สมาคมวิทยาศาสตร์ฯ ประชุม 27 ธ.ค. (Sky Room)
 - patch-20261225-intelnovation-update.js — QL 25/12 Intelnovation: UPDATE 17/12 95 ท่าน + เมนูกลางวัน/ค่ำ (V2)
 - import-20261225-rachachuros.js — BY 32/12 ราชาชูรส งานเลี้ยงปีใหม่ 25 ธ.ค. (Kontent Space)
+- import-20261225-yoku.js — BY 33/12 Yoku Group New Year 25 ธ.ค. (Rainbow Hall)
