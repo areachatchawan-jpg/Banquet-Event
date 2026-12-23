@@ -342,3 +342,4 @@
 - import-20261226-thaihealth.js — BY 35/12 สสส. ประชุม 26 ธ.ค. (Meeting Room 1 ชั้น 69)
 - import-20261227-taste2.js — BY 34/12 สมาคมวิทยาศาสตร์ฯ ประชุม 27 ธ.ค. (Sky Room)
 - patch-20261225-intelnovation-update.js — QL 25/12 Intelnovation: UPDATE 17/12 95 ท่าน + เมนูกลางวัน/ค่ำ (V2)
+- import-20261225-rachachuros.js — BY 32/12 ราชาชูรส งานเลี้ยงปีใหม่ 25 ธ.ค. (Kontent Space)
