@@ -346,3 +346,4 @@
 - import-20261225-yoku.js — BY 33/12 Yoku Group New Year 25 ธ.ค. (Rainbow Hall)
 - import-20261226-prudential.js — QL 27/12 พรูเด็นเชียล งานเลี้ยง 26 ธ.ค. (ร่าง · DD2)
 - patch-20261226-prudential-final.js — QL 27/12 พรูเด็นเชียล: Final 24.12 + เมนู A (V2)
+- patch-20261225-intelnovation-artwork.js — QL 25/12 Intelnovation: Artwork NOVI AI (ข้อมูลประกอบ)
