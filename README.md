@@ -348,3 +348,4 @@
 - patch-20261226-prudential-final.js — QL 27/12 พรูเด็นเชียล: Final 24.12 + เมนู A (V2)
 - patch-20261225-intelnovation-artwork.js — QL 25/12 Intelnovation: Artwork NOVI AI (ข้อมูลประกอบ)
 - import-20261226-redcross.js — BY 36/12 สภากาชาดไทย Volunteer Champions 26 ธ.ค. (Sky Room)
+- import-20261228-starbond.js — BY 37/12 สตาร์-บอนด์ งานกินเลี้ยงปีใหม่ 28 ธ.ค. (Kontent Space + Bangkok Sky 76)
